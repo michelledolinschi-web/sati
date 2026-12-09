@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10101a">
+    <meta name="description" content="KNIGHT: THE FOUR WORLDS — приключенческий 2D платформер о молодом рыцаре.">
+    <title>KNIGHT — THE FOUR WORLDS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">KNIGHT<span>.</span></a>
+
+    <nav class="navigation" id="navigation">
+        <a href="#home">Главная</a>
+        <a href="#story">История</a>
+        <a href="#worlds">Миры</a>
+        <a href="#hero">Герой</a>
+    </nav>
+
+    <a href="#worlds" class="header-btn">Исследовать миры ↗</a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Открыть меню" aria-expanded="false">
+        ☰
+    </button>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-background">
+        <img id="heroImage"
+             src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1800"
+             alt="Фэнтезийный мир игры">
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+        <div class="hero-label">
+            <span class="glow-dot"></span>
+            AN EPIC 2D PLATFORMER
+        </div>
+
+        <h1>
+            KNIGHT:<br>
+            <span>THE FOUR</span><br>
+            WORLDS
+        </h1>
+
+        <p class="hero-description">
+            Четыре мира. Древняя магия. Одна судьба.
+            Отправляйся в путешествие молодого рыцаря,
+            которому предстоит остановить повелителя тьмы.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#story" class="button button-primary">
+                Узнать историю →
+            </a>
+
+            <a href="#worlds" class="button button-outline">
+                Исследовать миры
+            </a>
+        </div>
+
+        <div class="hero-meta">
+            <span>⚔ 2D PLATFORMER</span>
+            <span>✦ FANTASY ADVENTURE</span>
+            <span>★ FOUR WORLDS</span>
+        </div>
+
+        <label class="upload-button">
+            ↑ Загрузить изображение Hero
+            <input type="file" accept="image/*"
+                   data-image-target="heroImage">
+        </label>
+    </div>
+
+    <div class="scroll-indicator">
+        SCROLL TO EXPLORE ↓
+    </div>
+</section>
+
+<!-- STORY -->
+
+<section class="story section" id="story">
+    <div class="section-heading reveal">
+        <span class="eyebrow">THE BEGINNING</span>
+        <h2>История начинается<br><span>с древнего дара</span></h2>
+    </div>
+
+    <div class="story-grid">
+        <div class="story-image reveal">
+            <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900"
+                alt="Древнее фэнтезийное королевство"
+                loading="lazy">
+
+            <span class="image-caption">A WORLD OF MYSTERY</span>
+        </div>
+
+        <div class="story-text reveal">
+            <span class="eyebrow">THE LEGEND</span>
+
+            <h3>Судьба целого мира в руках одного рыцаря</h3>
+
+            <p>
+                Когда-то четыре великих мира жили в гармонии.
+                Но однажды древняя тьма пробудилась, и загадочный
+                Тёмный Лорд начал поглощать их земли.
+            </p>
+
+            <p>
+                Молодой рыцарь отправляется в опасное путешествие,
+                чтобы восстановить равновесие. На его пути встретится
+                множество монстров, испытаний и древних секретов.
+            </p>
+
+            <p>
+                Его главным преимуществом становятся верный меч
+                и необычный магический пистолет, подаренный
+                древним хранителем.
+            </p>
+
+            <div class="story-quote">
+                «Даже самый маленький герой способен изменить судьбу мира».
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WORLDS -->
+
+<section class="worlds section" id="worlds">
+    <div class="section-heading reveal">
+        <span class="eyebrow">EXPLORE THE UNKNOWN</span>
+        <h2>Четыре мира.<br><span>Одна легенда.</span></h2>
+
+        <p>
+            Каждый мир хранит свои тайны, опасности
+            и уникальные артефакты.
+        </p>
+    </div>
+
+    <div class="world-grid">
+
+        <article class="world-card reveal">
+            <div class="world-image">
+                <img id="worldImage1"
+                     src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800"
+                     alt="Лесной мир" loading="lazy">
+                <span class="world-number">WORLD 01</span>
+                <label class="image-upload">
+                    ↑ Изменить фото
+                    <input type="file" accept="image/*"
+                           data-image-target="worldImage1">
+                </label>
+            </div>
+            <div class="world-info">
+                <span class="world-type">THE BEGINNING</span>
+                <h3>Зачарованный лес</h3>
+                <p>
+                    Таинственные леса, древние руины и первые
+                    испытания молодого рыцаря.
+                </p>
+                <span class="world-status">01 — THE FOREST</span>
+            </div>
+        </article>
+
+        <article class="world-card reveal">
+            <div class="world-image">
+                <img id="worldImage2"
+                     src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800"
+                     alt="Ледяные горы" loading="lazy">
+                <span class="world-number">WORLD 02</span>
+                <label class="image-upload">
+                    ↑ Изменить фото
+                    <input type="file" accept="image/*"
+                           data-image-target="worldImage2">
+                </label>
+            </div>
+            <div class="world-info">
+                <span class="world-type">FROZEN KINGDOM</span>
+                <h3>Ледяные горы</h3>
+                <p>
+                    Замёрзшие вершины, снежные монстры
+                    и забытые сокровища.
+                </p>
+                <span class="world-status">02 — THE ICE</span>
+            </div>
+        </article>
+
+        <article class="world-card reveal">
+            <div class="world-image">
+                <img id="worldImage3"
+                     src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800"
+                     alt="Огненные земли" loading="lazy">
+                <span class="world-number">WORLD 03</span>
+                <label class="image-upload">
+                    ↑ Изменить фото
+                    <input type="file" accept="image/*"
+                           data-image-target="worldImage3">
+                </label>
+            </div>
+            <div class="world-info">
+                <span class="world-type">LAND OF FIRE</span>
+                <h3>Огненные земли</h3>
+                <p>
+                    Опасные вулканы, раскалённые пещеры
+                    и могущественные противники.
+                </p>
+                <span class="world-status">03 — THE FIRE</span>
+            </div>
+        </article>
+
+        <article class="world-card reveal">
+            <div class="world-image">
+                <img id="worldImage4"
+                     src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?w=800"
+                     alt="Тёмное королевство" loading="lazy">
+                <span class="world-number">WORLD 04</span>
+                <label class="image-upload">
+                    ↑ Изменить фото
+                    <input type="file" accept="image/*"
+                           data-image-target="worldImage4">
+                </label>
+            </div>
+            <div class="world-info">
+                <span class="world-type">THE FINAL DESTINATION</span>
+                <h3>Тёмное королевство</h3>
+                <p>
+                    Последний мир, в котором скрывается
+                    повелитель тьмы.
+                </p>
+                <span class="world-status">04 — THE DARKNESS</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- HERO CHARACTER -->
+
+<section class="character section" id="hero">
+    <div class="character-grid">
+
+        <div class="character-visual reveal">
+            <div class="character-symbol">⚔</div>
+            <div class="character-glow"></div>
+            <div class="character-label">THE CHOSEN KNIGHT</div>
+        </div>
+
+        <div class="character-content reveal">
+            <span class="eyebrow">MEET THE HERO</span>
+
+            <h2>Молодой рыцарь.<br><span>Большая судьба.</span></h2>
+
+            <p>
+                Он ещё молод, но уже готов отправиться
+                навстречу опасности. Его путь начинается
+                с обычного путешествия, которое превращается
+                в легендарное приключение.
+            </p>
+
+            <div class="weapon-list">
+                <div class="weapon">
+                    <div class="weapon-icon">⚔️</div>
+                    <div>
+                        <h4>Древний меч</h4>
+                        <p>Верный клинок для ближнего боя.</p>
+                    </div>
+                </div>
+
+                <div class="weapon">
+                    <div class="weapon-icon">✦</div>
+                    <div>
+                        <h4>Магический пистолет</h4>
+                        <p>Таинственный подарок древнего хранителя.</p>
+                    </div>
+                </div>
+
+                <div class="weapon">
+                    <div class="weapon-icon">◆</div>
+                    <div>
+                        <h4>Древние артефакты</h4>
+                        <p>Секреты, которые помогут в путешествии.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL BOSS -->
+
+<section class="boss section">
+    <div class="boss-content reveal">
+        <span class="eyebrow">THE FINAL CHALLENGE</span>
+
+        <h2>В конце пути<br><span>ждёт Тьма.</span></h2>
+
+        <p>
+            Все четыре мира ведут к одной цели.
+            Собери древние артефакты, пройди испытания
+            и встреться с Тёмным Лордом.
+        </p>
+
+        <a href="#home" class="button button-primary">
+            Вернуться в начало ↑
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">KNIGHT<span>.</span></a>
+
+    <p>© 2026 KNIGHT: THE FOUR WORLDS</p>
+
+    <span>AN EPIC FANTASY ADVENTURE</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
